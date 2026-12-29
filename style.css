@@ -1,0 +1,7 @@
+:root{--bg:#f3f6ea;--ink:#24301b;--sub:#5b6a4d;--line:#d5dec4;--accent:#a8431a}
+@media(prefers-color-scheme:dark){:root{--bg:#1a2214;--ink:#eef3e2;--sub:#a9b79a;--line:#38452d;--accent:#f0a070}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif}
+main{max-width:860px;margin:0 auto;padding:40px 20px 64px}h1{font-size:28px;line-height:1.35;margin:0 0 8px}h2{font-size:20px;margin:0 0 6px}p{margin:0 0 14px}.sub{color:var(--sub)}
+a{color:var(--accent)}section,.item{border-top:1px solid var(--line);padding:28px 0}video,img{width:100%;height:auto;aspect-ratio:16/9;display:block;border-radius:10px;object-fit:cover}
+.item{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:20px;align-items:center}@media(max-width:600px){.item{grid-template-columns:1fr}}
+.btn{display:inline-block;margin-top:14px;padding:10px 20px;border-radius:8px;background:var(--accent);color:var(--bg);text-decoration:none;font-weight:600}
